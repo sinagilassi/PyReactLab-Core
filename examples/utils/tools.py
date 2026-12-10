@@ -6,11 +6,12 @@ from rich import print
 # NOTE: setup logger
 logger = logging.getLogger(__name__)
 
-# ::: print reaction analysis
+# ! ::: print reaction analysis
 
 
 def print_reaction_analysis(reaction: Any) -> None:
-    """Print a complete formatted analysis for a reaction.
+    """
+    Print a complete formatted analysis for a reaction.
 
     Parameters
     ----------
