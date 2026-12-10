@@ -249,6 +249,21 @@ class ReactionNetwork(BaseModel):
         self,
         components: list[Component] | None = None,
     ) -> list[list[float]]:
+        """
+        Returns the stoichiometric matrix for the specified components.
+        If no components are provided, the matrix for all components is returned.
+
+        Parameters
+        ----------
+        components : list[Component] | None, optional
+            The list of components for which to return the stoichiometric matrix.
+            If None, the matrix for all components is returned.
+
+        Returns
+        -------
+        list[list[float]]
+            The stoichiometric matrix for the specified components.
+        """
         component_ids = (
             self.component_ids
             if components is None
@@ -263,6 +278,20 @@ class ReactionNetwork(BaseModel):
         self,
         components: list[Component] | None = None,
     ) -> dict[str, list[float]]:
+        """
+        Returns stoichiometric matrix as a dictionary mapping component IDs to their corresponding rows.
+
+        Parameters
+        ----------
+        components : list[Component] | None, optional
+            The list of components for which to return the stoichiometric matrix dictionary.
+            If None, the dictionary for all components is returned.
+
+        Returns
+        -------
+        dict[str, list[float]]
+            A dictionary mapping component IDs to their corresponding rows in the stoichiometric matrix.
+        """
         component_ids = (
             self.component_ids
             if components is None
