@@ -1,7 +1,7 @@
 # import libs
 from pyreactlab_core.models.reaction import Reaction
 from pythermodb_settings.models import Component
-# ! print
+# ! print (not belonging to PyReactLab-Core)
 from examples.utils.tools import print_reaction_analysis
 
 # NOTE: define components
