@@ -69,6 +69,13 @@ class Reaction(BaseModel):
     -------
     _run_existing_analysis(self) -> Reaction
         Validates and analyzes the reaction after initialization.
+
+    Notes
+    -----
+    Reaction modes are defined by the symbols used to separate reactants and products in a reaction equation. The symbolic representation are as:
+    - "<=>" : Reversible reaction
+    - "=>"  : Irreversible reaction
+    - "="   : Equilibrium reaction
     """
     name: str
     reaction: str
